@@ -1,0 +1,7 @@
+{
+  "name": "SkyGuard Radar Simulator",
+  "description": "A high-fidelity desktop radar simulation for educational and visualization purposes, featuring real-time tracking, missile simulation, and AI threat detection.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
